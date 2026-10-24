@@ -1,6 +1,6 @@
 # Harish Kumar S G
 
-Final-year B.Tech CSE (Data Science & Generative AI) at SRM Institute of Science and Technology, Chennai, graduating 2027. I work on retrieval-augmented generation, NLP and vision-language models, and I'm most interested in making AI systems measurable and reliable.
+Final-year B.Tech CSE at SRM Institute of Science and Technology, Chennai, graduating 2027. I work on retrieval-augmented generation, NLP and vision-language models, and I'm most interested in making AI systems measurable and reliable.
 
 ### Selected work
 
