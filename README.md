@@ -10,7 +10,7 @@ I'm a final-year B.Tech CSE student at SRM Institute of Science and Technology, 
 
 ### Research
 
-- Second author, in submission: "Fusing Pixel Level Anomaly Detection with Vision Language Model Reasoning for Interpretable Industrial Defect Detection." Code and results: [Zenodo](https://doi.org/10.5281/zenodo.22846034).
+- Second author, in submission: "Fusing Pixel-Level Anomaly Detection with Vision-Language Model Reasoning for Interpretable Industrial Defect Detection." Code and results: [Zenodo](https://doi.org/10.5281/zenodo.22846034).
 - First author: "Cloud Native Smart Waste Management System Using Dynamic Geospatial Matching and Route Optimization." The abstract is in the NCICT'26 proceedings.
 - ORCID: [0009-0003-2678-1263](https://orcid.org/0009-0003-2678-1263)
 
