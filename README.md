@@ -16,7 +16,6 @@ I'm a final-year B.Tech CSE student at SRM Institute of Science and Technology, 
 
 ### Experience
 
-- Data Science Intern, RineX.Ai
 - Data Analytics Intern, Softrate
 - AI Lead, TechVayuna (CSE technical club, SRM Ramapuram), 2025 to 2026
 
